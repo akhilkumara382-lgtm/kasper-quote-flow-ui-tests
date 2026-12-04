@@ -1,0 +1,13 @@
+{
+  "name": "kasper-equipment-quote-flow-ui-tests",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "test": "playwright test",
+    "test:quote-1": "playwright test tests/equipment-quote/QUOTE-1.spec.ts"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.53.0",
+    "typescript": "^5.0.0"
+  }
+}
