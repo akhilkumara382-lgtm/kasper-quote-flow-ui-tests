@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "generatedBy": "mySDET",
+  "project": {
+    "name": "Kasper Equipment and Transport Quote Flow",
+    "automationProjectType": null
+  },
+  "suts": [],
+  "modules": [],
+  "folders": [
+    "config",
+    "docs",
+    "docs/test-cases",
+    "modules",
+    "modules/components",
+    "modules/flows",
+    "modules/pages",
+    "modules/test-data-builders",
+    "reports",
+    "reports/html",
+    "reports/screenshots",
+    "test-data",
+    "test-data/equipment",
+    "test-data/transport",
+    "test-data/users",
+    "tests",
+    "tests/equipment-quote",
+    "tests/quote-list",
+    "tests/sign-in",
+    "tests/transport-quote"
+  ]
+}

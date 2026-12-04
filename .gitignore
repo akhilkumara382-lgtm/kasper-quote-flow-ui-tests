@@ -1,0 +1,48 @@
+# Local environment and secrets — never commit real values
+.env
+.env.*
+!.env.example
+
+# JavaScript / TypeScript
+node_modules/
+dist/
+.npm/
+*.tsbuildinfo
+
+# Java / Kotlin
+target/
+build/
+.gradle/
+*.class
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# C# / .NET
+bin/
+obj/
+TestResults/
+*.user
+
+# Swift / Xcode
+.build/
+DerivedData/
+*.xcuserstate
+
+# Test results and reports
+test-results/
+allure-results/
+allure-report/
+*.log
+reports/*
+!reports/.gitkeep
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
